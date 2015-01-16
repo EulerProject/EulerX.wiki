@@ -1,5 +1,3 @@
-# Euler Input Wizard Tool Set Manual
-
 ## NAME
 * addID - takes a csv file as input and adds an extra identifier column to it
 (if multiple files are given as input, it merges them and operates on them as a unified file)
