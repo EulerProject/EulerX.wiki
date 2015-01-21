@@ -1,3 +1,7 @@
+## Introduction
+The stylesheet processor is integrated with Euler Toolkit and is being used for visualizing the outputs but it can also be used as a standalone tool set. It gets a graph as well as a stylesheet, both with defined Yaml formats, and generates a dot file. 
+
+## Instruction 
 To apply the stylesheet file on a graph use the following command (The default inputs are "data.yaml" and "stylesheet.yaml"):  
 * `cat data.yaml | y2d -s [stylesheetfile.yaml] > [result.dot]`
 
