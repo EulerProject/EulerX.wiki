@@ -1,9 +1,9 @@
-1. Run addRank  
+1. addRank  
 `addRank input.csv > output.csv`  
   * input.csv is a MIR file 
   * output.csv is a 3 column csv file \<Name, Year, Rank\>. You will see a number of question marks (?) in Rank column in this file, these are elements in Order ranking group. You can fill those with correct ranks before proceeding to the next step
 
-2. Run mirStats  
+2. mirStats  
 `mirStats -i input.csv -r ranks.csv > out.txt`
   * input.csv is the same MIR as previous step 
   * ranks.csv is the output of the previous step 
