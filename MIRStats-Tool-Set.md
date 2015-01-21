@@ -1,5 +1,5 @@
 ## Introduction
-This tool set gets a MIR file as input and generates some statistical information about it.
+This tool set takes a MIR file as input and generates some statistical information about it.
 
 ## Components
 * addRank - takes a MIR file as input and outputs a 3 column csv file \<Name, Year, Rank\>. You will see a number of question marks (?) in Rank column in this file, these are elements in Order ranking group. You can fill those with correct ranks before proceeding to the next step.
