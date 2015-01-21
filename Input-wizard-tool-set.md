@@ -5,7 +5,7 @@ This tool set gets two or more taxonomies as input and helps the user to create 
 * addID - takes a csv file as input and adds an extra identifier column to it
 (if multiple files are given as input, it merges them and operates on them as a unified file)
 
-* addIsa - takes one (or more) input files, groups them based on groupID outputs a file,"isa" + groupID for each group, which contains a set of suggested ISA pairs for that group
+* addIsa - takes one (or more) input files, groups them based on groupID outputs a file, named "isa"+groupID, for each group, which contains a set of suggested ISA pairs for that group
 
 * addArt - takes one (or more) input files, and optionally one (or more) files of suggested ISA pairs, and outputs a set of suggested articulation pairs between the groups elements
 
