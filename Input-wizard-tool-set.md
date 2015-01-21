@@ -1,7 +1,7 @@
-## INTRODUCTION
+## Introduction
 This tool set gets two or more taxonomies as input and suggests a set of ISA relationships for each taxonomy as well as a set of articulations between the two in csv format. After being verified by the user, the output csv file can be then converted to CleanTax and visualized by Euler. 
 
-## NAME
+## Components
 * addID - takes a csv file as input and adds an extra identifier column to it
 (if multiple files are given as input, it merges them and operates on them as a unified file)
 
