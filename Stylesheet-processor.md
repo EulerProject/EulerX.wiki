@@ -7,7 +7,7 @@ To apply the stylesheet file on a graph use the following command (The default i
 Example. Input visualization  
 * `cat [cleantaxfile.txt] | ./c2y | ./y2d -s [stylesheetfile.yaml] > [result.dot]`
 
-## YAML / Json Data File Format:
+## YAML Format for Graphs
 * Nodes:  
 Nodes are defined using two keys: concept, group. Example:
 ```
@@ -31,7 +31,7 @@ Graph:
   PW: 6
 ```
   
-## YAML/Json Stylesheet Format
+## YAML Format for Stylesheets
 
 1. graphstyle:  
   1. Graph attributes for dot file. Example:  
