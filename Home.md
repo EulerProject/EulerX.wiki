@@ -1,1 +1,1 @@
-Welcome to the EulerX wiki!
+Welcome to EulerX Toolkit wiki!
