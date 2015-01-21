@@ -6,6 +6,13 @@ The stylesheet processor is integrated with Euler Toolkit and is being used for 
 
 * y2d - takes a Euler output Yaml file as input and outputs a dot file
 
+## SYNOPSIS
+To apply the stylesheet file on a graph use the following command (The default inputs are "data.yaml" and "stylesheet.yaml"):  
+* `cat data.yaml | y2d -s [stylesheetfile.yaml] > [result.dot]`
+
+Example. Input visualization  
+* `cat [cleantaxfile.txt] | ./c2y | ./y2d -s [stylesheetfile.yaml] > [result.dot]`
+
 ## YAML Format for Graphs
 * Nodes:  
 Nodes are defined using two keys: concept, group. Example:
@@ -66,10 +73,3 @@ If the value of "penwidth" is on and "w" is defined in the datafile, the penwidt
 Also, "(w)display" means apply the penwidth value  
 “default” style will be applied if no style is defined for a node group or edge label.  
 "all" style is applied to all of the edges but it can be overwritten by the style defined for each label.
-
-## SYNOPSIS
-To apply the stylesheet file on a graph use the following command (The default inputs are "data.yaml" and "stylesheet.yaml"):  
-* `cat data.yaml | y2d -s [stylesheetfile.yaml] > [result.dot]`
-
-Example. Input visualization  
-* `cat [cleantaxfile.txt] | ./c2y | ./y2d -s [stylesheetfile.yaml] > [result.dot]`
