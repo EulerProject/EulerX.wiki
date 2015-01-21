@@ -1,11 +1,10 @@
 ## Introduction
 The stylesheet processor is integrated with Euler Toolkit and is being used for visualizing the outputs but it can also be used as a standalone tool set. It gets a graph as well as a stylesheet, both with defined Yaml formats, and generates a dot file. 
 
-To apply the stylesheet file on a graph use the following command (The default inputs are "data.yaml" and "stylesheet.yaml"):  
-* `cat data.yaml | y2d -s [stylesheetfile.yaml] > [result.dot]`
+## Components
+* c2y - takes a CleanTax file as input and outputs it in Euler output Yaml format
 
-Example. Input visualization  
-* `cat [cleantaxfile.txt] | ./c2y | ./y2d -s [stylesheetfile.yaml] > [result.dot]`
+* y2d - takes a Euler output Yaml file as input and outputs a dot file
 
 ## YAML Format for Graphs
 * Nodes:  
@@ -67,3 +66,10 @@ If the value of "penwidth" is on and "w" is defined in the datafile, the penwidt
 Also, "(w)display" means apply the penwidth value  
 “default” style will be applied if no style is defined for a node group or edge label.  
 "all" style is applied to all of the edges but it can be overwritten by the style defined for each label.
+
+## SYNOPSIS
+To apply the stylesheet file on a graph use the following command (The default inputs are "data.yaml" and "stylesheet.yaml"):  
+* `cat data.yaml | y2d -s [stylesheetfile.yaml] > [result.dot]`
+
+Example. Input visualization  
+* `cat [cleantaxfile.txt] | ./c2y | ./y2d -s [stylesheetfile.yaml] > [result.dot]`
