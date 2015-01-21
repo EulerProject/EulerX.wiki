@@ -13,7 +13,7 @@ This tool set gets two or more taxonomies as input and helps the user to create 
 
 * c2csv - generates a 3 column csv file from a cleanTax file, which can be then be used as a test input for Input Wizard Toolset for evaluating it. 
 
-## SYNOPSIS
+## Synopsis
 * `addID -i csv_file -i csv_file .... > csv_file`
 
 * `addIsa  -i csv_file -i csv_file .... `
@@ -24,7 +24,7 @@ This tool set gets two or more taxonomies as input and helps the user to create 
 
 * `c2csv  -i  cleanTax_file > csv_file` 
 
-## DESCRIPTION
+## Description
 * addID  
   * Note: It is assumed that the first line is a header line  
   * Receives one or more csv file with 3 column <Simple_Name, According_To, Rank> as input and adds a new column **ID** to each row.  
