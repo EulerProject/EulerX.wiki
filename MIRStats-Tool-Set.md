@@ -15,4 +15,4 @@ If you see some non-zero values in the "?" row, it means, there are still some "
 
 * `mirStats -i input.csv -r ranks.csv > out.csv`
 
-* `mirStats -i out.csv -r ranks.csv > out.tex`
+* `mirStats2latex -i out.csv -r ranks.csv > out.tex`
