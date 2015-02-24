@@ -3,7 +3,7 @@
 
 **Toolsets** 
 * [[Stylesheet Processor]]
-* [[MIR Stats]]
-* [[Input Wizard]]
+* [[MIRStats Tool Set]]
+* [[Input Wizard Tool Set]]
 
 
