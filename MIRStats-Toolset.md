@@ -1,5 +1,5 @@
 ## Introduction
-This tool set takes a MIR file as input and outputs some statistical information about it in csv format as well as customized LaTeX tables. 
+This toolset takes a MIR file as input and outputs some statistical information about it in csv format as well as customized LaTeX tables. 
 
 ## Components
 * addRank - takes a MIR file as input and outputs a 3 column csv file \<Name, Year, Rank\>. You may see a number of question marks (?) in Rank column in this file, these are the elements that their could not be identified based on their name string (mostly in "Order" ranking group). The user is asked to fill these question marks with correct ranks before proceeding to the next step.
