@@ -1,4 +1,4 @@
-# Faculty
+### Faculty
 
 [Bertram Ludaescher](http://faculty.engineering.ucdavis.edu/ludaescher/)
 
@@ -6,7 +6,7 @@
 
 [Nico Franz](https://sols.asu.edu/people/nico-franz)
 
-# PhD Students
+### PhD Students
 [Mingmin Chen](http://csiflabs.cs.ucdavis.edu/~michen/)
 
 [Shizhuo Yu](http://daks.ucdavis.edu/?page_id=506)
