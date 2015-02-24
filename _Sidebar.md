@@ -1,7 +1,7 @@
 **Introduction**
 * [[About Euler Project]]
 
-**Toolsets** 
+**Tool Sets** 
 * [[Stylesheet Processor]]
 * [[MIRStats Tool Set]]
 * [[Input Wizard Tool Set]]
