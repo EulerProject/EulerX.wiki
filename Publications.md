@@ -12,7 +12,7 @@
 
 * Thau, D., Bowers, S., & Ludäscher, B. (2010). [Towards best-effort merge of taxonomically organized data](http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=5452756&tag=1). Data Engineering Workshops (ICDEW), 2010 IEEE 26th International Conference on.
 
-* Thau, D., Bowers, S.,&  Ludäscher, B. (2009). Merging Sets of Taxonomically Organized Data using Concept Mappings under Uncertainty. OTM ’09 Proceedings of the Confederated International Conferences, CoopIS, DOA, IS, and ODBASE 2009 on On the Move to Meaningful Internet Systems. Springer-Verlag, 1103-1120.
+* Thau, D., Bowers, S.,&  Ludäscher, B. (2009). [Merging Sets of Taxonomically Organized Data using Concept Mappings under Uncertainty](http://link.springer.com/chapter/10.1007%2F978-3-642-05151-7_26#page-1). OTM ’09 Proceedings of the Confederated International Conferences, CoopIS, DOA, IS, and ODBASE 2009 on On the Move to Meaningful Internet Systems. Springer-Verlag, 1103-1120.
 
 * Thau, D., Bowers, S., &   Ludäscher, B. (2009). [Merging Taxonomies under RCC-5 Algebraic Articulations](http://koreascience.or.kr/search/articlepdf_ocean.jsp?url=http://ocean.kisti.re.kr/downfile/volume/kiss/E1EIKI/2009/v3n2/E1EIKI_2009_v3n2_109.pdf). Journal of Computing Science and Engineering: 109-126.
 
