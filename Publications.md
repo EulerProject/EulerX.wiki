@@ -20,7 +20,7 @@
 
 * Thau, D., and Ludäscher, B. (2007). [Reasoning about taxonomies in first-order logic](http://www.sciencedirect.com/science/article/pii/S1574954107000489). Ecological Informatics 2007: 195-209.
 
-## Conference Presentations and Invited Talks
+## Presentations and Invited Talks
 
 * Franz, N.M., B. Ludäscher, M. Chen, S. Yu & S. Bowers. 2014. "Aligning insect phylogenies: Perelleschus and other cases." ESA Annual Meeting, Portland, OR. 
 
