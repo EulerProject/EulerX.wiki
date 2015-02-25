@@ -36,4 +36,4 @@
 * Chen, M. 2013.  ["EULER/X: A Toolkit for Logic-based TaxonomyIntegration"](http://www-ps.informatik.uni-kiel.de/kdpd2013/talks/chen.pdf), 22nd International Workshop on Functional and (Constraint) Logic Programming, Kiel, Germany.
 
 ## Posters
-Chen, M., Yu, S., Kianmajd, P., Franz, N., Bowers, S., & Ludäscher, B. (2014). Provenance for Explaining Taxonomy Alignments, TaPP'14 – 6th USENIX Workshop on the Theory and Practice of Provenance.
+* Chen, M., Yu, S., Kianmajd, P., Franz, N., Bowers, S., & Ludäscher, B. (2014). [Provenance for Explaining Taxonomy Alignments](http://taxonbytes.org/pdf/ChenEtAl2014-ProvenanceTaxonomyAlignments-TaPP2014Poster.pdf), TaPP'14 – 6th USENIX Workshop on the Theory and Practice of Provenance.
