@@ -6,7 +6,7 @@
 
 * Chen, M., Yu, S., Franz, N.M., Bowers, S., & Ludäscher, B. (2014).  [A Hybrid Diagnosis Approach Combining Black-Box and White-Box Reasoning](http://link.springer.com/chapter/10.1007/978-3-319-09870-8_9). _In Rules on the Web. From Theory to Applications_ (pp. 127-141). Springer International Publishing.
 
-* Chen, M., Yu, S., Franz, N.M., Bowers, S., & Ludäscher, B. (2013). [Euler/X: A Toolkit for Logic-based Taxonomy Integration](https://www.informatik.uni-kiel.de/uploads/tx_publication/tr-1306-bericht.pdf#page=229). _CHRISTIAN-ALBRECHTS-UNIVERSITAT ZU KIEL _(2013): 219.
+* Chen, M., Yu, S., Franz, N.M., Bowers, S., & Ludäscher, B. (2013). [Euler/X: A Toolkit for Logic-based Taxonomy Integration](https://www.informatik.uni-kiel.de/uploads/tx_publication/tr-1306-bericht.pdf#page=229). CHRISTIAN-ALBRECHTS-UNIVERSITAT ZU KIEL(2013): 219.
 
 * Franz, N. M., Thau, D. (2010). [Biological taxonomy and ontology development: scope and limitations](https://journals.ku.edu/index.php/jbi/article/viewArticle/3927). _Biodiversity informatics_, 7:45-66.
 
