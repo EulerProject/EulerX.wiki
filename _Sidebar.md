@@ -1,6 +1,7 @@
 **Introduction**
 * [[About Euler Project]]
 * [[People]]
+* [[Publications]]
 
 **Tool Sets** 
 * [[Stylesheet Processor]]
