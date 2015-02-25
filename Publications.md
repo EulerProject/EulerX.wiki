@@ -22,11 +22,11 @@
 
 ## Presentations and Invited Talks
 
-* Franz, N.M., B. Ludäscher, M. Chen, S. Yu & S. Bowers. 2014. "Aligning insect phylogenies: Perelleschus and other cases." _ESA Annual Meeting_, Portland, OR. 
+* Franz, N.M., B. Ludäscher, M. Chen, S. Yu & S. Bowers. 2014. ["Aligning insect phylogenies: Perelleschus and other cases."](http://www.slideshare.net/taxonbytes/franz-2014-esa-aligning-insect-phylogenies-perelleschus-and-other-cases-41654235) _ESA Annual Meeting_, Portland, OR. 
 
-* Franz, N.M. 2014. Invited talk: "Tracking taxonomic change across classifications and phylogenies." _Workshop – Understanding Taxon Ranges in Space and Time – University of California at Berkeley_, Global Change Biology, Berkeley, CA.  
+* Franz, N.M. 2014. Invited talk: ["Tracking taxonomic change across classifications and phylogenies."](http://www.slideshare.net/taxonbytes/franz-2014-bigcb-tracking-change-across-classifications-and-phylogenies) _Workshop – Understanding Taxon Ranges in Space and Time – University of California at Berkeley_, Global Change Biology, Berkeley, CA.  
 
-* Franz, N.M. 2014. Invited talk: "Explaining taxonomy's legacy to computers – how and why?" _Symposium – The Meaning of Names: Naming Diversity in the 21st Century_, University of Colorado, Boulder, CO. 
+* Franz, N.M. 2014. Invited talk: ["Explaining taxonomy's legacy to computers – how and why?"](http://www.slideshare.net/taxonbytes/franz-2014-explaining-taxonomys-legacy-to-computers-how-and-why) _Symposium – The Meaning of Names: Naming Diversity in the 21st Century_, University of Colorado, Boulder, CO. 
  
 *  Chen, M., S. Yu, N. Franz, S. Bowers & B. Ludäscher. 2014. "A hybrid diagnosis approach combining black-box and white-box approaches." _RuleML 2014 – 8th International Web Rule Symposium_, Prague, Czech Republic.  
 * Zhang, G. & N. Franz. 2014. "Integrating and visualizing taxonomic concept changes in the Heteroptera." 5th Quadrennial Meeting of the Heteropterists' Society, Washington, DC. 
