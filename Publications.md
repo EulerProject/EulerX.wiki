@@ -1,6 +1,6 @@
 ## Papers
 
-* Franz, N.M., Chen, M., Yu, S., Bowers, S. & Ludäscher, B. (2014). Names are not good enough: reasoning overtaxonomic change in the Andropogon complex. Semantic Web – Interoperability, Usability, Applicability – Special Issue on Semantics for Biodiversity. (In Review)
+* Franz, N.M., Chen, M., Yu, S., Bowers, S. & Ludäscher, B. (2014). [Names are not good enough: reasoning overtaxonomic change in the Andropogon complex](http://taxonbytes.org/pdf/FranzEtAl2014-ReasoningTaxonomicChangeAndropogon.pdf). Semantic Web – Interoperability, Usability, Applicability – Special Issue on Semantics for Biodiversity. (In Review)
 
 * Franz, N. M., Chen, M., Yu, S., Kianmajd, P., Bowers, S., & Ludaescher, B. (2015). Reasoning over Taxonomic Change: Exploring Alignments for the Perelleschus Use Case. PLoS ONE.
 
