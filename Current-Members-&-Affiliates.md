@@ -1,4 +1,4 @@
-## Researchers:
+## Researchers
 
 **Current:**
 
@@ -15,7 +15,7 @@
 * [Todd J. Green](http://web.cs.ucdavis.edu/~green/), Department of Computer Science
 University of California, Davis. 
 
-## Graduate Students:
+## Graduate Students
 
 * [Mingmin Chen](mailto: mikemmchen@gmail.com), Department of Computer Science, University of California, Davis.
 
@@ -23,7 +23,9 @@ University of California, Davis.
 
 * [Parisa Kianmajd](http://daks.ucdavis.edu/?page_id=479), Department of Computer Science, University of California, Davis.
 
-## Undergraduate Students:
+## Undergraduate Students
+
+**Former:**
 
 * [Corwin Bryan] (mailto:cbryan2@zagmail.gonzaga.edu), Gonzaga University.
 
