@@ -10,7 +10,7 @@ Researchers:
 
 * [Timothy McPhillips]()
 
-Graduate Students:
+## Graduate Students:
 
 * [Mingmin Chen](http://csiflabs.cs.ucdavis.edu/~michen/), Department of Computer Science, University of California at Davis.
 
