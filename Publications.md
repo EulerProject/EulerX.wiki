@@ -22,6 +22,10 @@
 
 * Thau, D., and Ludäscher, B. (2007). [Reasoning about taxonomies in first-order logic](http://www.sciencedirect.com/science/article/pii/S1574954107000489). _Ecological Informatics 2007_: 195-209.
 
+## Dissertations
+
+* M. Chen. Query Optimization and Taxonomy Integration. Ph.D. Dissertation, University of California at Davis, Davis, CA, 2014.
+
 ## Presentations and Invited Talks
 
 * Franz, N.M., B. Ludäscher, M. Chen, S. Yu & S. Bowers. 2014. ["Aligning insect phylogenies: Perelleschus and other cases."](http://www.slideshare.net/taxonbytes/franz-2014-esa-aligning-insect-phylogenies-perelleschus-and-other-cases-41654235) _ESA Annual Meeting_, Portland, OR. 
