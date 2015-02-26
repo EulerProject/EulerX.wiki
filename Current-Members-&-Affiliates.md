@@ -27,4 +27,4 @@ University of California, Davis.
 
 * Dylan Kaai, [mailto:debert@zagmail.gonzaga.edu contact]
 
-* Paul Jewell [mailto:pjewell@zagmail.gonzaga.edu contact]
+* Paul Jewell [mailto:pjewell@zagmail.gonzaga.edu, contact]
