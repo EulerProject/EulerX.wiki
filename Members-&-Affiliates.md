@@ -27,8 +27,8 @@ University of California, Davis.
 
 **Former:**
 
-* [Corwin Bryan] (mailto:cbryan2@zagmail.gonzaga.edu), Gonzaga University.
+* [Corwin Bryan] (mailto:cbryan2@zagmail.gonzaga.edu), Department of Computer Science, Gonzaga University.
 
-* [Dylan Kaai] (mailto:debert@zagmail.gonzaga.edu), Gonzaga University. 
+* [Dylan Kaai] (mailto:debert@zagmail.gonzaga.edu), Department of Computer Science, Gonzaga University. 
 
-* [Paul Jewell] (mailto: pjewell@zagmail.gonzaga.edu), Gonzaga University.
+* [Paul Jewell] (mailto: pjewell@zagmail.gonzaga.edu), Department of Computer Science, Gonzaga University.
