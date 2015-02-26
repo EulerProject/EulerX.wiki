@@ -1,6 +1,6 @@
 ## Researchers:
 
-Current:
+**Current:**
 
 * [Bertram Ludäscher](http://faculty.engineering.ucdavis.edu/ludaescher/), Department of Computer Science, University of California, Davis, and Graduate School of Library and Information Science, University of Illinois at Urbana-Champaign.
 
@@ -10,7 +10,7 @@ Current:
 
 * [Timothy McPhillips](), University of Illinois at Urbana-Champaign.
 
-Former:
+**Former:**
 
 * [Todd J. Green](http://web.cs.ucdavis.edu/~green/), Department of Computer Science
 University of California, Davis. 
