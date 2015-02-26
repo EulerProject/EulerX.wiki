@@ -1,6 +1,6 @@
 **Introduction**
 * [[About Euler Project]]
-* [[People]]
+* [[Current Members & Affiliates]]
 * [[Publications]]
 * [[Concept Taxonomy @ taxonbytes]]
 
