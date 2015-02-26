@@ -16,7 +16,7 @@
 
 * Thau, D., Bowers, S., &   Ludäscher, B. (2009). [Merging Taxonomies under RCC-5 Algebraic Articulations](http://koreascience.or.kr/search/articlepdf_ocean.jsp?url=http://ocean.kisti.re.kr/downfile/volume/kiss/E1EIKI/2009/v3n2/E1EIKI_2009_v3n2_109.pdf). _Journal of Computing Science and Engineering_: 109-126.
 
-* Thau, David, Shawn Bowers, and Bertram Ludäscher. (2009) [CleanTax: A Framework for Reasoning about Taxonomies.] (http://www.aaai.org/Papers/Symposia/Spring/2009/SS-09-02/SS09-02-010.pdf) AAAI Spring Symposium: Benchmarking of Qualitative Spatial and Temporal Reasoning Systems.
+* Thau, David, Shawn Bowers, and Bertram Ludäscher. (2009). [CleanTax: A Framework for Reasoning about Taxonomies.] (http://www.aaai.org/Papers/Symposia/Spring/2009/SS-09-02/SS09-02-010.pdf) AAAI Spring Symposium: Benchmarking of Qualitative Spatial and Temporal Reasoning Systems.
 
 * Thau, David. (2008). [Reasoning about taxonomies and articulations](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=3&cad=rja&uact=8&ved=0CDYQFjAC&url=http%3A%2F%2Fdl.acm.org%2Fft_gateway.cfm%3Fid%3D1387153&ei=VQ_uVPS7BtbioATjsoCoDA&usg=AFQjCNF3QqxOMliQTMmmCyG3wsHxu1xZ2g&sig2=i-1a_uK8l0Lnana4BVrvKw&bvm=bv.86956481,d.cGU). _Proceedings of the 2008 EDBT Ph.D. workshop_: 11-19.
 
