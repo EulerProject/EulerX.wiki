@@ -1,5 +1,7 @@
 ## Researchers:
 
+Current:
+
 * [Bertram Ludäscher](http://faculty.engineering.ucdavis.edu/ludaescher/), Department of Computer Science, University of California, Davis, and Graduate School of Library and Information Science, University of Illinois at Urbana-Champaign.
 
 * [Shawn Bowers](http://www.cs.gonzaga.edu/~bowers/), Department of Computer Science, Gonzaga University.
@@ -8,7 +10,7 @@
 
 * [Timothy McPhillips](), University of Illinois at Urbana-Champaign.
 
-## Former Members:
+Former:
 
 * [Todd J. Green](http://web.cs.ucdavis.edu/~green/), Department of Computer Science
 University of California, Davis. 
