@@ -8,6 +8,10 @@
 
 * [Timothy McPhillips]()
 
+## Former Members:
+
+* [Todd J. Green](http://web.cs.ucdavis.edu/~green/) 
+
 ## Graduate Students:
 
 * [Mingmin Chen](http://csiflabs.cs.ucdavis.edu/~michen/), Department of Computer Science, University of California at Davis.
@@ -16,6 +20,6 @@
 
 * [Parisa Kianmajd](http://daks.ucdavis.edu/?page_id=479), Department of Computer Science, University of California at Davis.
 
-## Undergraduate Students
+## Undergraduate Students:
 
 * 
