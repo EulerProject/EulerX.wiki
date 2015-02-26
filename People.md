@@ -1,3 +1,6 @@
+## Current Members & Affiliates:
+
+PIs and Researchers:
 
 * [Bertram Ludaescher](http://faculty.engineering.ucdavis.edu/ludaescher/), Department of Computer Science, University of California at Davis, and Graduate School of Library and Information Science, University of Illinois at Urbana-Champaign.
 
@@ -5,8 +8,13 @@
 
 * [Nico Franz](https://sols.asu.edu/people/nico-franz), School of Life Sciences, Arizona State University. 
 
+*[Timothy McPhillips]
+
+Graduate Students:
 * [Mingmin Chen](http://csiflabs.cs.ucdavis.edu/~michen/), Department of Computer Science, University of California at Davis.
 
 * [Shizhuo Yu](http://daks.ucdavis.edu/?page_id=506), Department of Computer Science, University of California at Davis.
 
 * [Parisa Kianmajd](http://daks.ucdavis.edu/?page_id=479), Department of Computer Science, University of California at Davis.
+
+## Undergraduate Students
