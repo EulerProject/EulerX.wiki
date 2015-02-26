@@ -1,6 +1,4 @@
-## Current Members & Affiliates:
-
-Researchers:
+## Researchers:
 
 * [Bertram Ludaescher](http://faculty.engineering.ucdavis.edu/ludaescher/), Department of Computer Science, University of California at Davis, and Graduate School of Library and Information Science, University of Illinois at Urbana-Champaign.
 
