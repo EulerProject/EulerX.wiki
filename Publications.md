@@ -37,7 +37,7 @@
 * Franz, N.M. 2014. Invited talk: ["Explaining taxonomy's legacy to computers – how and why?"](http://www.slideshare.net/taxonbytes/franz-2014-explaining-taxonomys-legacy-to-computers-how-and-why) _Symposium – The Meaning of Names: Naming Diversity in the 21st Century_, University of Colorado, Boulder, CO. 
  
 *  Chen, M., S. Yu, N. Franz, S. Bowers & B. Ludäscher. 2014. "A hybrid diagnosis approach combining black-box and white-box approaches." _RuleML 2014 – 8th International Web Rule Symposium_, Prague, Czech Republic.  
-* Zhang, G. & N. Franz. 2014. "Integrating and visualizing taxonomic concept changes in the Heteroptera." 5th Quadrennial Meeting of the Heteropterists' Society, Washington, DC. 
+* Zhang, G. & N.M. Franz. 2014. "Integrating and visualizing taxonomic concept changes in the Heteroptera." 5th Quadrennial Meeting of the Heteropterists' Society, Washington, DC. 
 
 * Franz, N.M. 2014. ["A Toolkit for Reconciling Multiple Taxonomic Perspectives: Euler/X and Perelleschus Use Case"](http://www.slideshare.net/taxonbytes/franz-et-al), _TDWG_, Florence, Italy.
 
