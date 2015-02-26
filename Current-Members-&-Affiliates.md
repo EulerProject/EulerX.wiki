@@ -23,8 +23,8 @@ University of California, Davis.
 
 ## Undergraduate Students:
 
-* Corwin Bryan, [mailto: cbryan2@zagmail.gonzaga.edu contact]
+* Corwin Bryan, [mailto:cbryan2@zagmail.gonzaga.edu contact]
 
-* Dylan Kaai, [mailto: debert@zagmail.gonzaga.edu contact]
+* Dylan Kaai, [mailto:debert@zagmail.gonzaga.edu contact]
 
-* Paul Jewell [mailto: pjewell@zagmail.gonzaga.edu contact]
+* Paul Jewell [mailto:pjewell@zagmail.gonzaga.edu contact]
