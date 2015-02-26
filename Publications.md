@@ -2,6 +2,8 @@
 
 * Franz, N. M., Chen, M., Yu, S., Kianmajd, P., Bowers, S., & Ludäscher, B. (2015). [Reasoning over Taxonomic Change: Exploring Alignments for the Perelleschus Use Case](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0118247). _PLoS ONE_.
 
+* Franz, N. M., Pier, N. M., Reeder, D. M., Chen, M., Yu, S., Kianmajd, P., Bowers, S., & Ludäscher, B. (2014). [Taxonomic Provenance: Two Influential Primate Classifications Logically Aligned](http://arxiv.org/abs/1412.1025). arXiv preprint arXiv:1412.1025.
+
 * Franz, N.M., Chen, M., Yu, S., Bowers, S. & Ludäscher, B. (2014). [Names are not good enough: reasoning overtaxonomic change in the Andropogon complex](http://taxonbytes.org/pdf/FranzEtAl2014-ReasoningTaxonomicChangeAndropogon.pdf). _Semantic Web – Interoperability, Usability, Applicability – Special Issue on Semantics for Biodiversity_. (In Review)
 
 * Chen, M., Yu, S., Franz, N.M., Bowers, S., & Ludäscher, B. (2014).  [A Hybrid Diagnosis Approach Combining Black-Box and White-Box Reasoning](http://link.springer.com/chapter/10.1007/978-3-319-09870-8_9). _In Rules on the Web. From Theory to Applications_ (pp. 127-141). Springer International Publishing.
