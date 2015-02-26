@@ -2,6 +2,7 @@
 * [[About Euler Project]]
 * [[People]]
 * [[Publications]]
+* [[Concept Taxonomy @ taxonbytes]]
 
 **Toolsets** 
 * [[Stylesheet Processor]]
