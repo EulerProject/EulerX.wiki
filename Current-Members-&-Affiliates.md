@@ -6,7 +6,7 @@
 
 * [Nico Franz](https://sols.asu.edu/people/nico-franz), School of Life Sciences, Arizona State University. 
 
-* [Timothy McPhillips]()
+* [Timothy McPhillips](), University of Illinois at Urbana-Champaign.
 
 ## Former Members:
 
