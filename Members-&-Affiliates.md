@@ -17,7 +17,7 @@ University of California, Davis.
 
 ## Graduate Students
 
-* [Mingmin Chen](mailto: mikemmchen@gmail.com), Department of Computer Science, University of California, Davis.
+* [Mingmin Chen](), Department of Computer Science, University of California, Davis.
 
 * [Shizhuo Yu](http://daks.ucdavis.edu/?page_id=506), Department of Computer Science, University of California, Davis.
 
