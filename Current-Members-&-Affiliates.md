@@ -1,6 +1,6 @@
 ## Researchers:
 
-* [Bertram Ludäscher](http://faculty.engineering.ucdavis.edu/ludaescher/), Department of Computer Science, University of California at Davis, and Graduate School of Library and Information Science, University of Illinois at Urbana-Champaign.
+* [Bertram Ludäscher](http://faculty.engineering.ucdavis.edu/ludaescher/), Department of Computer Science, University of California, Davis, and Graduate School of Library and Information Science, University of Illinois at Urbana-Champaign.
 
 * [Shawn Bowers](http://www.cs.gonzaga.edu/~bowers/), Department of Computer Science, Gonzaga University.
 
@@ -10,15 +10,16 @@
 
 ## Former Members:
 
-* [Todd J. Green](http://web.cs.ucdavis.edu/~green/) 
+* [Todd J. Green](http://web.cs.ucdavis.edu/~green/), Department of Computer Science
+University of California, Davis. 
 
 ## Graduate Students:
 
-* [Mingmin Chen](http://csiflabs.cs.ucdavis.edu/~michen/), Department of Computer Science, University of California at Davis.
+* [Mingmin Chen](http://csiflabs.cs.ucdavis.edu/~michen/), Department of Computer Science, University of California, Davis.
 
-* [Shizhuo Yu](http://daks.ucdavis.edu/?page_id=506), Department of Computer Science, University of California at Davis.
+* [Shizhuo Yu](http://daks.ucdavis.edu/?page_id=506), Department of Computer Science, University of California, Davis.
 
-* [Parisa Kianmajd](http://daks.ucdavis.edu/?page_id=479), Department of Computer Science, University of California at Davis.
+* [Parisa Kianmajd](http://daks.ucdavis.edu/?page_id=479), Department of Computer Science, University of California, Davis.
 
 ## Undergraduate Students:
 
