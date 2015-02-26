@@ -8,7 +8,7 @@ PIs and Researchers:
 
 * [Nico Franz](https://sols.asu.edu/people/nico-franz), School of Life Sciences, Arizona State University. 
 
-*[Timothy McPhillips]
+* [Timothy McPhillips]
 
 Graduate Students:
 * [Mingmin Chen](http://csiflabs.cs.ucdavis.edu/~michen/), Department of Computer Science, University of California at Davis.
