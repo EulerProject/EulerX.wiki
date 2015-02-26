@@ -1,6 +1,6 @@
 ## Researchers:
 
-* [Bertram Ludaescher](http://faculty.engineering.ucdavis.edu/ludaescher/), Department of Computer Science, University of California at Davis, and Graduate School of Library and Information Science, University of Illinois at Urbana-Champaign.
+* [Bertram Ludäscher](http://faculty.engineering.ucdavis.edu/ludaescher/), Department of Computer Science, University of California at Davis, and Graduate School of Library and Information Science, University of Illinois at Urbana-Champaign.
 
 * [Shawn Bowers](http://www.cs.gonzaga.edu/~bowers/), Department of Computer Science, Gonzaga University.
 
