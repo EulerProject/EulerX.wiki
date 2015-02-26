@@ -1,6 +1,6 @@
 ## Current Members & Affiliates:
 
-PIs and Researchers:
+Researchers:
 
 * [Bertram Ludaescher](http://faculty.engineering.ucdavis.edu/ludaescher/), Department of Computer Science, University of California at Davis, and Graduate School of Library and Information Science, University of Illinois at Urbana-Champaign.
 
@@ -11,6 +11,7 @@ PIs and Researchers:
 * [Timothy McPhillips]()
 
 Graduate Students:
+
 * [Mingmin Chen](http://csiflabs.cs.ucdavis.edu/~michen/), Department of Computer Science, University of California at Davis.
 
 * [Shizhuo Yu](http://daks.ucdavis.edu/?page_id=506), Department of Computer Science, University of California at Davis.
