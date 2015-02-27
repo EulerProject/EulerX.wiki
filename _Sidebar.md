@@ -1,5 +1,5 @@
 **Introduction**
-* [[About Euler Project]]
+* [[About Euler]]
 * [[Members & Affiliates]]
 * [[Publications]]
 * [[Concept Taxonomy @ taxonbytes]]
