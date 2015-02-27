@@ -40,26 +40,36 @@ articulation abs abstract
 [1.E {equals overlaps} 2.G]
 ```
 
-The input visualization:
-![](https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/abstract4.svg)
+The input visualization:   
+![](https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/abstract4.png)
 
 The command line:
 * `euler -i abstract4.txt --iv`
 
-### Inconsistency analysis (Example [coverage](https://github.com/EulerProject/EulerX/blob/main/example/coverage/coverage.txt))
+### Inconsistency analysis (Example [coverage](https://github.com/EulerProject/EulerX/blob/main/example/coverage/coverage.txt))   
+![](https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/coverage.png)
+
 The command line
 * `lattice.sh coverage.txt`
 
-The lattice visualization
+The lattice visualization   
+![](https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/coverage_fulllat.png)
 
 ### The consistent example (Example [abstract4](https://github.com/EulerProject/EulerX/blob/main/example/abstract4/abstract4.txt))
 Individual / summary-view possible worlds visualization
 The command line:
-* `euler -i abstract4.txt -e mnpw`
+* `euler -i abstract4.txt -e mnpw`   
+https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/abstract4_0_mnpw.png
+https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/abstract4_0_mnpw.png
+https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/abstract4_0_mnpw.png
+https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/abstract4_0_mnpw.png
+https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/abstract4_0_mnpw.png
+https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/abstract4_0_mnpw.png
+https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/abstract4_0_mnpw.png
+
 
 The visualization of summary-view of “all worlds”
 
 Possible worlds cluster
 The command line:
 * `euler -i abstract4.txt -e mnpw --pwcluster --simpcluster`
-
