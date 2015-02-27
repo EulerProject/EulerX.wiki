@@ -41,35 +41,36 @@ articulation abs abstract
 ```
 
 The input visualization:   
-![](https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/abstract4.png)
+<img src="https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/abstract4.png" width="350" />
 
 The command line:
 * `euler -i abstract4.txt --iv`
 
 ### Inconsistency analysis (Example [coverage](https://github.com/EulerProject/EulerX/blob/main/example/coverage/coverage.txt))   
-![](https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/coverage.png)
+<img src="https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/coverage.png" width="200" />
 
 The command line
 * `lattice.sh coverage.txt`
 
 The lattice visualization   
-![](https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/coverage_fulllat.png)
+<img src="https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/coverage_fulllat.png" width="200" />
 
 ### The consistent example (Example [abstract4](https://github.com/EulerProject/EulerX/blob/main/example/abstract4/abstract4.txt))
 Individual / summary-view possible worlds visualization
 The command line:
 * `euler -i abstract4.txt -e mnpw`   
-https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/abstract4_0_mnpw.png
-https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/abstract4_0_mnpw.png
-https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/abstract4_0_mnpw.png
-https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/abstract4_0_mnpw.png
-https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/abstract4_0_mnpw.png
-https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/abstract4_0_mnpw.png
-https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/abstract4_0_mnpw.png
+<img src="https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/abstract4_0_mnpw.png" width="200" />
+<img src="https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/abstract4_1_mnpw.png" width="200" />
+<img src="https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/abstract4_2_mnpw.png" width="200" />
+<img src="https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/abstract4_3_mnpw.png" height="200" />
+<img src="https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/abstract4_4_mnpw.png" width="200" />
+<img src="https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/abstract4_5_mnpw.png" width="200" />
+<img src="https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/abstract4_6_mnpw.png" width="200" />
 
-
-The visualization of summary-view of “all worlds”
+The visualization of summary-view of “all worlds”   
+<img src="https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/abstract4_all.png" width="350" />
 
 Possible worlds cluster
 The command line:
-* `euler -i abstract4.txt -e mnpw --pwcluster --simpcluster`
+* `euler -i abstract4.txt -e mnpw --pwcluster --simpcluster`   
+<img src="https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/abstract4_cl.png" width="350" />
