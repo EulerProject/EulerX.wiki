@@ -4,7 +4,7 @@ EulerX is a set of tools that facilitates reasoning and integration (merging) am
 Welcome to EulerX Toolkit Wiki!
 
 **Introduction**
-* [[About Euler]]
+* [[About Euler Project]]
 * [[Members & Affiliates]]
 * [[Publications]]
 
