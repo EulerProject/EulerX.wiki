@@ -1,4 +1,6 @@
 ### Introduction
+***
+
 * [[About Euler Project]]
 * [[Members & Affiliates]]
 * [[Publications]]
