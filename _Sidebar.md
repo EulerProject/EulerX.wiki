@@ -7,7 +7,7 @@
 **Reasoning** 
 * [[Reasoning Tool]]
 
-** Other Toolsets **
+**Other Toolsets**
 * [[Stylesheet Processor]]
 * [[MIRStats Toolset]]
 * [[Input Wizard Toolset]]
