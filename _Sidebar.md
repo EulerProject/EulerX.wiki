@@ -1,9 +1,8 @@
-***
 ### Introduction
 * [[About Euler Project]]
 * [[Members & Affiliates]]
 * [[Publications]]
-
+___
 ### Toolsets
 * [[Reasoning Tool]]
 * [[Stylesheet Processor]]
