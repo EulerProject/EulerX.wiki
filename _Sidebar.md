@@ -1,5 +1,5 @@
 **Introduction**
-* [[About Euler]]
+* [[About Euler Projecy]]
 * [[Members & Affiliates]]
 * [[Publications]]
 
