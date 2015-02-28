@@ -2,7 +2,7 @@
 * [[About Euler]]
 * [[Members & Affiliates]]
 * [[Publications]]
-* [[Concept Taxonomy @ taxonbytes]]
+
 
 **Toolsets**
 * [[Reasoning Tool]]
