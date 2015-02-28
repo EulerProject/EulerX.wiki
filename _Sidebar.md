@@ -4,10 +4,8 @@
 * [[Publications]]
 * [[Concept Taxonomy @ taxonbytes]]
 
-**Overview** 
-* [[Reasoning Tool]]
-
 **Toolsets**
+* [[Reasoning Tool]]
 * [[Stylesheet Processor]]
 * [[MIRStats Toolset]]
 * [[Input Wizard Toolset]]
