@@ -17,11 +17,13 @@ University of California, Davis.
 
 ## Graduate Students
 
-* [Mingmin Chen](), Department of Computer Science, University of California, Davis.
-
 * [Shizhuo Yu](http://daks.ucdavis.edu/?page_id=506), Department of Computer Science, University of California, Davis.
 
 * [Parisa Kianmajd](http://daks.ucdavis.edu/?page_id=479), Department of Computer Science, University of California, Davis.
+
+**Former:**
+
+* [Mingmin Chen](), Department of Computer Science, University of California, Davis.
 
 ## Undergraduate Students
 
