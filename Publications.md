@@ -6,8 +6,6 @@
 
 * Franz, N.M., Chen, M., Kianmajd, P., Yu, S., Bowers, S. & Ludäscher, B. (2014). [Names are not good enough: reasoning overtaxonomic change in the Andropogon complex](http://taxonbytes.org/pdf/FranzEtAl2014-ReasoningTaxonomicChangeAndropogon.pdf). _Semantic Web – Interoperability, Usability, Applicability – Special Issue on Semantics for Biodiversity_. (In Review)
 
-* Chen, M., Yu, S., Franz, N.M., Kianmajd, P., Bowers, S., & Ludäscher, B. (2014).  [Euler: A Logic-Based Toolkit for Aligning and Reconciling Multiple Taxonomic Perspectives](http://www.slideshare.net/ludaesch/bertram-cirss2014). [CIRSS Seminar](http://cirssweb.lis.illinois.edu/Events/eventDetails.php?id=214), Graduate School for Library and Information Science, University of Illinois at Urbana-Champaign
-
 * Chen, M., Yu, S., Franz, N.M., Bowers, S., & Ludäscher, B. (2014).  [A Hybrid Diagnosis Approach Combining Black-Box and White-Box Reasoning](http://link.springer.com/chapter/10.1007/978-3-319-09870-8_9). _In Rules on the Web. From Theory to Applications_ (pp. 127-141). Springer International Publishing.
 
 * Chen, M., Yu, S., Franz, N.M., Bowers, S., & Ludäscher, B. (2013). [Euler/X: A Toolkit for Logic-based Taxonomy Integration](https://www.informatik.uni-kiel.de/uploads/tx_publication/tr-1306-bericht.pdf#page=229). CHRISTIAN-ALBRECHTS-UNIVERSITAT ZU KIEL(2013): 219.
@@ -40,7 +38,11 @@
 
 * Franz, N.M. 2014. Invited talk: ["Explaining taxonomy's legacy to computers – how and why?"](http://www.slideshare.net/taxonbytes/franz-2014-explaining-taxonomys-legacy-to-computers-how-and-why) _Symposium – The Meaning of Names: Naming Diversity in the 21st Century_, University of Colorado, Boulder, CO. 
  
+* Chen, M., Yu, S., Franz, N.M., Kianmajd, P., Bowers, S., & Ludäscher, B. (2014).  [Euler: A Logic-Based Toolkit for Aligning and Reconciling Multiple Taxonomic Perspectives](http://www.slideshare.net/ludaesch/bertram-cirss2014). [_CIRSS Seminar_](http://cirssweb.lis.illinois.edu/Events/eventDetails.php?id=214), Graduate School for Library and Information Science, University of Illinois at Urbana-Champaign
+
+
 *  Chen, M., S. Yu, N. Franz, S. Bowers & B. Ludäscher. 2014. ["A hybrid diagnosis approach combining black-box and white-box approaches."](http://www.slideshare.net/ludaesch/bertrams-talk-on-hybrid-diagnosis) _RuleML 2014 – 8th International Web Rule Symposium_, Prague, Czech Republic.  
+
 * Zhang, G. & N.M. Franz. 2014. "Integrating and visualizing taxonomic concept changes in the Heteroptera." 5th Quadrennial Meeting of the Heteropterists' Society, Washington, DC. 
 
 * Franz, N.M. 2014. ["A Toolkit for Reconciling Multiple Taxonomic Perspectives: Euler/X and Perelleschus Use Case"](http://www.slideshare.net/taxonbytes/franz-et-al), _TDWG_, Florence, Italy.
