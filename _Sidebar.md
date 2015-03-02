@@ -1,6 +1,6 @@
 ### Introduction
 * [[About Euler Project]]
-* [[Members & Affiliates]]
+* [[Project Members]]
 * [[Publications]]
 
 ### Toolsets
