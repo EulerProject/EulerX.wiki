@@ -5,7 +5,7 @@ Welcome to EulerX Toolkit Wiki!
 
 **Introduction**
 * [[About Euler Project]]
-* [[Members & Affiliates]]
+* [[Project Members]]
 * [[Publications]]
 
 **Toolsets** 
