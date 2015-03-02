@@ -4,7 +4,9 @@
 
 * Franz, N. M., Pier, N. M., Reeder, D. M., Chen, M., Yu, S., Kianmajd, P., Bowers, S., & Ludäscher, B. (2014). [Taxonomic Provenance: Two Influential Primate Classifications Logically Aligned](http://arxiv.org/abs/1412.1025). arXiv preprint arXiv:1412.1025.
 
-* Franz, N.M., Chen, M., Yu, S., Bowers, S. & Ludäscher, B. (2014). [Names are not good enough: reasoning overtaxonomic change in the Andropogon complex](http://taxonbytes.org/pdf/FranzEtAl2014-ReasoningTaxonomicChangeAndropogon.pdf). _Semantic Web – Interoperability, Usability, Applicability – Special Issue on Semantics for Biodiversity_. (In Review)
+* Franz, N.M., Chen, M., Kianmajd, P., Yu, S., Bowers, S. & Ludäscher, B. (2014). [Names are not good enough: reasoning overtaxonomic change in the Andropogon complex](http://taxonbytes.org/pdf/FranzEtAl2014-ReasoningTaxonomicChangeAndropogon.pdf). _Semantic Web – Interoperability, Usability, Applicability – Special Issue on Semantics for Biodiversity_. (In Review)
+
+* Chen, M., Yu, S., Franz, N.M., Kianmajd, P., Bowers, S., & Ludäscher, B. (2014).  [Euler: A Logic-Based Toolkit for Aligning and Reconciling Multiple Taxonomic Perspectives](http://www.slideshare.net/ludaesch/bertram-cirss2014). [CIRSS Seminar](http://cirssweb.lis.illinois.edu/Events/eventDetails.php?id=214), Graduate School for Library and Information Science, University of Illinois at Urbana-Champaign
 
 * Chen, M., Yu, S., Franz, N.M., Bowers, S., & Ludäscher, B. (2014).  [A Hybrid Diagnosis Approach Combining Black-Box and White-Box Reasoning](http://link.springer.com/chapter/10.1007/978-3-319-09870-8_9). _In Rules on the Web. From Theory to Applications_ (pp. 127-141). Springer International Publishing.
 
