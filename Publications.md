@@ -26,7 +26,9 @@
 
 ## Dissertations
 
-* Chen, M. (2014). Query Optimization and Taxonomy Integration. Ph.D. Dissertation, University of California at Davis, Davis, CA.
+* Chen, Mingmin (2014). Query Optimization and Taxonomy Integration. Ph.D. Dissertation, University of California at Davis, Davis, CA.
+
+* Thau, David (2010). Reasoning about Taxonomies. Ph.D. Dissertation, University of California at Davis, Davis, CA.
 
 ## Presentations and Invited Talks
 
