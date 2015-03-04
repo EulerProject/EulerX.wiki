@@ -26,8 +26,7 @@ This toolset gets two or more taxonomies as input and helps the user to create i
 
 ## Description
 * addID  
-  * Note: It is assumed that the first line is a header line  
-  * Receives one or more csv file with 3 column <Simple_Name, According_To, Rank> as input and adds a new column **ID** to each row.  
+  * Receives one or more csv file with 3 column <Simple_Name, According_To, Rank> (with the first line as the header line) as input and adds a new column **ID** to each row.  
   * The ID is of format **TaxonID**.**Rank****No**, in which **TaxonID** is the taxonomy id (a number assigned to each According_To value), **Rank** is a pair tuple produced by mapping the <Rank> column in the input into (one letter, number) where number shows the position of this rank in and <No> is an incremental number that is assigned to the rows sorted based on **Rank, Simple_Name**.
 
 * addIsa  
