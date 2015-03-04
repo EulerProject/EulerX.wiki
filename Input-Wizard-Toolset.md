@@ -26,11 +26,11 @@ This toolset gets two or more taxonomies as input and helps the user to create i
 
 ## Description
 * addID  
-  * Receives one or more csv file with 3 column <Simple_Name, According_To, Rank> (with the first line as the header line) as input and adds a new column **ID** to each row.  
+  * Receives one (or more) csv file(s) with 3 column <Simple_Name, According_To, Rank> (with the first line as the header line) as input and adds a new column **ID** to each row.  
   * The ID is of format **TaxonID**.**Rank****No**, in which **TaxonID** is the taxonomy id (a number assigned to each According_To value), **Rank** is a pair tuple produced by mapping the <Rank> column in the input into (one letter, number) where number shows the position of this rank in and <No> is an incremental number that is assigned to the rows sorted based on **Rank, Simple_Name**.
 
 * addIsa  
-  * Receives one or more csv file with 4 column <ID, Simple_Name, According_To, Rank> as input and for each groupID, returns a csv file of suggested ISA pairs:  
+  * Receives one (or more) csv file(s) with 4 column <ID, Simple_Name, According_To, Rank> as input and for each groupID, returns a csv file of suggested ISA pairs:  
 \<**ID**, **TaxonID**, **Rank**, **No**, **Scientific_Name**\>, ISA, \<**ID**, **TaxonID**, **Rank**, **No**, **Scientific_Name**\>  
 the user is then asked to verify these isa relations and use the result as input for the next step  
   * the user can use p2c to convert the suggested ISA pais to cleanTax format and visualize it using Euler visualizer (i.e. use c2y to convert it to yaml and y2d to convert to dot).addArt
@@ -39,8 +39,8 @@ the user is then asked to verify these isa relations and use the result as input
 the user is then asked to revise these relations and replace the ? with appropriate articulation.
 
 * p2c  
-Receives a csv file of revised articulation or ISA pairs, or both as well as the input file with the name of each taxonomic group, and converts it to standard cleanTax format.
+Receives a csv file of revised articulation, ISA pairs, or both as well as the input file with the name of each taxonomic group, and converts it to standard cleanTax format.
 
 * c2csv
   * Receives a cleanTax file as input and returns a 3 column <Name, Author, Rank> csv file that can be used as an input for input wizard.
-  * The goal is to reverse engineer cleanTax files and compared the suggested articulation pairs by input wizard with the correct ones to gauge its efficiency.
+  * The goal is to reverse engineer cleanTax files and compare the suggested articulation pairs by the input wizard with the correct ones to gauge its efficiency.
