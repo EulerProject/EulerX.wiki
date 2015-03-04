@@ -23,7 +23,7 @@ University of California, Davis.
 
 **Former:**
 
-* [Mingmin Chen](mailto:michen@ucdavis.edu), Department of Computer Science, University of California, Davis.
+* [Mingmin Chen](mailto:mikemmchen@gmail.com), Department of Computer Science, University of California, Davis.
 
 ## Undergraduate Students
 
