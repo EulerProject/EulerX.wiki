@@ -1,5 +1,5 @@
 ## Introduction
-The stylesheet processor is integrated with Euler Toolkit and is being used for visualizing the outputs but it can also be used as an standalone tool set. It gets a plain graph as well as a stylesheet, both with defined Yaml formats, and generates a dot file. 
+The stylesheet processor is integrated with Euler Toolkit and is being used for visualizing input/output graphs but it can also be used as an standalone tool set. It gets a plain graph (in Euler CleanTax format or a pre-defined Yaml-based format) as well as a stylesheet (in a pre-defined Yaml format) and generates a dot file for the graph. 
 
 ## Components
 * c2y - takes a CleanTax file as input and outputs it in Euler output Yaml format
