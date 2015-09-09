@@ -73,3 +73,5 @@ If the value of "penwidth" is on and "w" is defined in the datafile, the penwidt
 Also, "(w)display" means apply the penwidth value  
 “default” style will be applied if no style is defined for a node group or edge label.  
 "all" style is applied to all of the edges but it can be overwritten by the style defined for each label.
+
+* [Here](https://github.com/EulerProject/EulerX/tree/master/default_stylesheet) you can find the list of currently defined default stylesheets
