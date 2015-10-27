@@ -1,5 +1,7 @@
 ## Papers
 
+* Jansen, M.A., Franz, N.M (2015). [Phylogenetic revision of Minyomerus Horn, 1876 sec. Jansen & Franz, 2015 (Coleoptera, Curculionidae) using taxonomic concept annotations and alignments] (http://zookeys.pensoft.net/articles.php?id=6001). ZooKeys. (In Press)
+
 * Franz, N. M., Chen, M., Yu, S., Kianmajd, P., Bowers, S., & Ludäscher, B. (2015). [Reasoning over Taxonomic Change: Exploring Alignments for the Perelleschus Use Case](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0118247). _PLoS ONE_.
 
 * Franz, N. M., Pier, N. M., Reeder, D. M., Chen, M., Yu, S., Kianmajd, P., Bowers, S., & Ludäscher, B. (2014). [Taxonomic Provenance: Two Influential Primate Classifications Logically Aligned](http://arxiv.org/abs/1412.1025). arXiv preprint arXiv:1412.1025.
