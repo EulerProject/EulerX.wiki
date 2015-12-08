@@ -10,8 +10,8 @@ The basic commands (run taxonomy alignment problem) are
 
 ## Consistent example: [abstract4](https://github.com/EulerProject/EulerX/tree/main/example/abstract4/abstract4.txt)
 * Input visualization 
-`euler -i abstract4.txt --iv`
-`euler2 show abstract4.txt iv`
+ * `euler -i abstract4.txt --iv`
+ * `euler2 show abstract4.txt iv`
 
 * Get all possible worlds (individual pw view and summary view) and polynomial encoding:
  * Using DLV: `euler -i abstract4.txt -e mnpw`
