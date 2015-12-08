@@ -63,22 +63,22 @@ The command line:
 <img src="https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/coverage.png" width="200" />
 
 The command line
-* `lattice.sh coverage.txt`
+* `lattice.sh coverage.txt`   
 
 The lattice visualization   
 <img src="https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/coverage_fulllat.png" width="200" />
 
-or, in new command line interface
-* `euler2 align coverage.txt --fourinone`
+or, in new command line interface   
+* `euler2 align coverage.txt --fourinone`   
 
-The four-in-one lattice visualization
+The four-in-one lattice visualization   
 <img src="https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/coverage_fourinone.png" width="200" />
 
 ### The consistent example (Example [abstract4](https://github.com/EulerProject/EulerX/blob/main/example/abstract4/abstract4.txt))
 Individual / summary-view possible worlds visualization
 The command line:
-* `euler -i abstract4.txt -e mnpw`
-* `euler2 show pw` after running alignment problem
+* `euler -i abstract4.txt -e mnpw`   
+* `euler2 show pw` after running alignment problem   
 <img src="https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/abstract4_0_mnpw.png" width="200" />
 <img src="https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/abstract4_1_mnpw.png" width="200" />
 <img src="https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/abstract4_2_mnpw.png" width="200" />
