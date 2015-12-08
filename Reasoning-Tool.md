@@ -1,13 +1,17 @@
 ## General commands
+Note: the new command line interface starts with `euler2` while the old command line interface start with `euler`.
 To see all EulerX commands, please use
 * `euler -h`
+* `euler2 -h`
 
-The basic command is
+The basic commands (run taxonomy alignment problem) are
 * `euler -i INPUT.TXT -e ENCODINGS [--reasoner=REASONER] [OTHER_OPTIONS]`
+* `euler2 align INPUT.TXT [-o OUTFOLDER] [-e ENCODINGS][-r REASONER][OTHER_OPTIONS]`
 
 ## Consistent example: [abstract4](https://github.com/EulerProject/EulerX/tree/main/example/abstract4/abstract4.txt)
 * Input visualization 
 `euler -i abstract4.txt --iv`
+`euler2 show abstract4.txt iv`
 
 * Get all possible worlds (individual pw view and summary view) and polynomial encoding:
  * Using DLV: `euler -i abstract4.txt -e mnpw`
