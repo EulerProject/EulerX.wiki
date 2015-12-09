@@ -9,7 +9,7 @@ Welcome to EulerX Toolkit Wiki!
 * [[Publications]]
 
 **Toolsets** 
-* [[Reasoning Tool]]
+* [[Euler Reasoning Tool]]
 * [[Stylesheet Processor]]
 * [[MIRStats Toolset]]
 * [[Input Wizard Toolset]]
