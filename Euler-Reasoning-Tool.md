@@ -68,6 +68,7 @@ The command line
 
 The lattice visualization   
 <img src="https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/coverage_fulllat.png" width="200" />
+
 In the above figure, solid red octagons	and solid green	boxes, in order, denote	MIS and	MCS.
 or, in new command line interface   
 * `euler2 align coverage.txt --fourinone`   
