@@ -59,17 +59,19 @@ The command line:
 * `euler -i abstract4.txt --iv`
 * `euler2 show abstrac4.txt iv`
 
-### Inconsistency analysis (Example [coverage](https://github.com/EulerProject/EulerX/blob/main/example/coverage/coverage.txt))   
+### Inconsistency analysis (Example [coverage]
+Here is an example of two inconsistent taxonomies (the set of articulations have conflict(s)).
+(https://github.com/EulerProject/EulerX/blob/main/example/coverage/coverage.txt))   
 <img src="https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/coverage.png" width="200" />
 
-By performing a model-based diagnosis, we can find the minimal inconsistent subset (MICS), which shows which articulations are inconsistent, and maximal consistent subset (MCS), which directs us to solving the inconsistency. 		
+By performing a model-based diagnosis, we can find the minimal inconsistent subset (MICS), which shows the smallest subset of articulations that are inconsistent, and maximal consistent subset (MCS), which directs us to how to solve the inconsistency. 		
 The command line
 * `lattice.sh coverage.txt`   
 
 The lattice visualization   
 <img src="https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/coverage_fulllat.png" width="200" />
 
-In the above figure, solid red octagons	and solid green	boxes, in order, denote	MIS and	MCS. The solid blue lines show the transition from a consistent to an inconsistent set and the dotted green/blue arrows shows the transition between consistent/inconsistent sets of articulations. In the current example, articulations {1,2,3} are inconsistent. To resolve the consistency, following the solid blue lines, we can choose either of the three solid green rectangles denoting sets {1,2}, {1,3}, and {2,3}. 
+In the above figure, solid red octagons	and solid green	boxes, in order, denote	MIS and	MCS. The solid blue lines show the transition from a consistent set to an inconsistent one, and the dotted green/blue arrows show the transition between consistent and inconsistent sets of articulations. In the current example, {1,2,3} are the minimal inconsistent set of articulations. To resolve the consistency, following the solid blue lines, we can choose either of the three solid green rectangles denoting sets {1,2}, {1,3}, and {2,3}. 
 
 In the new command line interface, we can use the "fourinone" command:   
 * `euler2 align coverage.txt --fourinone`   
