@@ -62,18 +62,19 @@ The command line:
 ### Inconsistency analysis (Example [coverage](https://github.com/EulerProject/EulerX/blob/main/example/coverage/coverage.txt))   
 <img src="https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/coverage.png" width="200" />
 
+By performing a model-based diagnosis, we can find the minimal inconsistent subset (MICS), which shows which articulations are inconsistent, and maximal consistent subset (MCS), which directs us to solving the inconsistency. 		
 The command line
 * `lattice.sh coverage.txt`   
 
 The lattice visualization   
 <img src="https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/coverage_fulllat.png" width="200" />
-
+In the above figure, solid red octagons	and solid green	boxes, in order, denote	MIS and	MCS.
 or, in new command line interface   
 * `euler2 align coverage.txt --fourinone`   
 
 The four-in-one lattice visualization   
 <img src="https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/coverage_fourinone.png" width="200" />
-
+		
 ### The consistent example (Example [abstract4](https://github.com/EulerProject/EulerX/blob/main/example/abstract4/abstract4.txt))
 Individual / summary-view possible worlds visualization
 The command line:
