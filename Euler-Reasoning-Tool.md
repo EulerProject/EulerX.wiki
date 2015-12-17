@@ -69,7 +69,7 @@ The command line
 * `lattice.sh coverage.txt`   
 
 The lattice visualization   
-<img src="https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/coverage_fulllat.png" width="200" />
+<img src="https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/coverage_fulllat.png" width="200" align = center />
 
 In the above figure, solid red octagons	and solid green	boxes, in order, denote	MIS and	MCS. The solid blue lines show the transition from a consistent set to an inconsistent one, and the dotted green/blue arrows show the transition between consistent and inconsistent sets of articulations. In the current example, {1,2,3} are the minimal inconsistent set of articulations. To resolve the consistency, following the solid blue lines, we can choose either of the three solid green rectangles denoting sets {1,2}, {1,3}, and {2,3}. 
 
