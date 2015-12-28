@@ -78,6 +78,14 @@ In the new command line interface, we can use the "fourinone" command:
 
 The four-in-one lattice visualization   
 <img src="https://github.com/EulerProject/EulerX/blob/main/example/images_in_wiki/coverage_fourinone.png" width="200" />
+
+The four-in-one lattice will give you a powerset lattice which shows four special knowledge products here, including:   
+* MIS: Minimal Inconsistent Subsets (red box)
+* MCS: maximal Consistent Subsets (green box)
+* MUS: Minimal Unique (articulation) Subsets (green octagon)
+* MAA: Maximal Ambiguous Articulation (sets) (cyan diamond)
+
+Computing single MIS is necessary to compute all MIS, then consider about a lattice approaches for a use-case. If there are n articulations, the lattice will have 2^n nodes, each node is a combination of articulations while each edge is a subset relation between the two sets. This lattice we called it Diagnostic Lattice. We color each consistent set of node as green, while color each inconsistent set of node as red. Based on propagation rule, we know any subsets of a green node is green and any supersets of a red node is red. So, each MIS is a red node whose offsprings are green and each MCS is a green node whose ancestors are red. Not only inconsistency analysis, we can use lattice approach in ambiguous analysis approach. Given n articulations, instead of looking whether the result is logically consistent, we look at the number of possible worlds output. We assert the result is unique when there is only one possible world while it is ambiguous when there is two or more. This is still a diagnostic lattice and is conceptually similar to inconsistency analysis lattice. The MIS and MCS in inconsistency lattice can be regarded as MUS, short for Minimal Unique (articulation) Subsets, and MAA, short for Maximal Ambiguous Articulations (sets). 
 		
 ### The consistent example (Example [abstract4](https://github.com/EulerProject/EulerX/blob/main/example/abstract4/abstract4.txt))
 Individual / summary-view possible worlds visualization
