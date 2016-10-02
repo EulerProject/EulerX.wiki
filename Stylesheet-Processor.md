@@ -2,9 +2,9 @@
 The stylesheet processor is integrated with Euler Toolkit and is being used for visualizing input/output graphs but it can also be used as an standalone tool set. It gets a plain graph (in Euler CleanTax format or a pre-defined Yaml-based format) as well as a stylesheet (in a pre-defined Yaml format) and generates a dot file for the graph. 
 
 ## Components
-* c2y - takes a CleanTax file as input and outputs it in Euler output Yaml format
+* [c2y](https://github.com/EulerProject/EulerX/blob/master/src-el/Parisa-wizard/c2y) - takes a CleanTax file as input and outputs it in Euler output Yaml format
 
-* y2d - takes a Euler output Yaml file as input and outputs a dot file
+* [y2d](https://github.com/EulerProject/EulerX/blob/master/src-el/y2d) - takes a Euler output Yaml file as input and outputs a dot file
 
 ## Synopsis
 To apply the stylesheet file on a graph use the following command (The default inputs are "data.yaml" and "stylesheet.yaml"):  
@@ -73,5 +73,5 @@ If the value of "penwidth" is on and "w" is defined in the datafile, the penwidt
 Also, "(w)display" means apply the penwidth value  
 “default” style will be applied if no style is defined for a node group or edge label.  
 "all" style is applied to all of the edges but it can be overwritten by the style defined for each label.
-## Examples
-[Here](https://github.com/EulerProject/EulerX/tree/master/default_stylesheet) you can find the list of currently defined default stylesheets
+## Using Stylesheets Processor in Euler
+The default stylesheets for running Euler are in folder [default_stylesheet/](https://github.com/EulerProject/EulerX/tree/master/default_stylesheet). Users can customize their own stylesheets. In order to do this, simple copy and paste all stylesheets in this default_stylesheet/ folder to a separate subfolder "stylesheets/" in the folder of input example, and then customize them.
