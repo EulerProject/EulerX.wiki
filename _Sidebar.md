@@ -4,6 +4,7 @@
 * [[Publications]]
 
 ### Toolsets
+* [[Euler Input File Checker]]
 * [[Euler Reasoning Tool]]
 * [[Stylesheet Processor]]
 * [[MIRStats Toolset]]
