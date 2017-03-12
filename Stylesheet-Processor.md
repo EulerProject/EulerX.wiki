@@ -73,5 +73,53 @@ If the value of "penwidth" is on and "w" is defined in the datafile, the penwidt
 Also, "(w)display" means apply the penwidth value  
 “default” style will be applied if no style is defined for a node group or edge label.  
 "all" style is applied to all of the edges but it can be overwritten by the style defined for each label.
+
 ## Using Stylesheets Processor in Euler
 The default stylesheets for running Euler are in folder [default_stylesheet/](https://github.com/EulerProject/EulerX/tree/master/default_stylesheet). Users can customize their own stylesheets. In order to do this, simple copy and paste all stylesheets in this default_stylesheet/ folder to a separate subfolder "stylesheets/" in the folder of input example, and then customize them.
+
+## Examples of stylesheet change in Euler
+* Disable the legends  
+  Open the corresponding stylesheet yaml file need to be changed, switch legend "off" under "graphstyle".  
+```
+  graphstyle:
+    graph: "rankdir=LR"
+    face2face: "on"
+    subgraph: "off"
+    legend: "off"
+```
+
+* Change styles of nodes in input or possible worlds visualizations:  
+  The stylesheet file "inputstyle.yaml" (for input visualization) and "rcgstyle.yaml" (for possible worlds visualization) show the formats as:
+```
+  nodestyle:
+    all: "shape=circle style=filled fillcolor=\"#FFFFFF\""
+    "1": "shape=box style=filled fillcolor=\"#CCFFCC\""
+    "2": "shape=octagon style=filled fillcolor=\"#FFFFCC\""
+    "3": "shape=box style=filled fillcolor=\"#CCCCFF\""
+    "4": "shape=box style=filled fillcolor=\"#FFCCCC\""
+    "5": "shape=box style=filled fillcolor=\"#CCFFFF\""
+    default: "shape=circle style=filled fillcolor=\"#FFFFFF\""
+```
+where the numbers ("1", "2", "3", "4", "5") represent the taxonomies in input ("1" represents the first taxonomy from input file, "2" represents the second, and so on), "all" and "default" represents the styles of nodes in general case. User may change the nodes style of corresponding taxonomy by adding the constraints between the double quotes, or add their own style entry for particular taxonomy.  
+
+change the fonts to "Helvetica" for nodes from first taxonomy
+```
+    "1": "shape=box style=filled fillcolor=\"#CCFFCC\" fontname=\"helvetica\""
+```
+
+add an entry line for a particular taxonomy "myTax" under "nodestyle"
+```
+    "myTax": "shape=box style=filled fillcolor=\"#CCFFCC\" fontname=\"helvetica\""
+```
+
+* Change styles of edges:  
+  Similar to change on nodes, change the styles of edges of corresponding group:
+
+Disable the arrow head of the articulation edge in input visualization: open "inputstyle.yaml", change it as follows:
+```
+      label: "Art."
+      dot: "style=dotted color=\"#AA00FF\" constraint=true penwidth=3 arrowhead=none"
+      display: "label"
+      penwidth: "off"
+```
+
