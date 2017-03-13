@@ -15,6 +15,7 @@ Welcome to EulerX Toolkit Wiki!
 * [[Input Wizard Toolset]]
 
 **Other Resources**
+* [[Limitations]]
 * [[Concept Taxonomy @ taxonbytes]]
 
 
