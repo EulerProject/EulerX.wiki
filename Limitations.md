@@ -1,0 +1,1 @@
+While Euler can handle more than 2 taxonomies for any taxonomy alignment problem, if there are more than 5 taxonomies, the stylesheet processor defaults to an "unstyled" rendering.
